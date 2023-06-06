@@ -1,34 +1,5 @@
 # Linux
 
-### Table of Contents
-
-- [Linux](#linux)
-    - [Table of Contents](#table-of-contents)
-    - [Linux Commands](#linux-commands)
-      - [grep](#grep)
-      - [grep options](#grep-options)
-      - [cp](#cp)
-      - [cp options](#cp-options)
-      - [alias](#alias)
-      - [alias options](#alias-options)
-      - [cat](#cat)
-      - [cat options](#cat-options)
-      - [rm](#rm)
-      - [rm options](#rm-options)
-      - [mkdir](#mkdir)
-      - [mkdir options](#mkdir-options)
-      - [touch](#touch)
-      - [touch options](#touch-options)
-      - [echo](#echo)
-      - [echo options](#echo-options)
-      - [wc](#wc)
-      - [wc options](#wc-options)
-      - [awk](#awk)
-      - [awk options](#awk-options)
-    - [Wildcards](#wildcards)
-    - [Aliases](#aliases)
-
-
 ### Linux Commands
 
 #### grep
